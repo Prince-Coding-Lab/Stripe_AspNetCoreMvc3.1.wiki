@@ -17,3 +17,17 @@ Download or clone the repo in your local system. Compile the code and run it on 
 * CVV can be any three digit number
 
 Once you click on buy now. you can login into your stripe account and see the payments in dashboard. 
+
+## Screenshots
+
+**home screen**
+
+![Home Screen](https://raw.githubusercontent.com/Prince-Coding-Lab/Stripe_AspNetCoreMvc3.1/master/PrinceLabz.Stripe/wwwroot/Stripe_s1.PNG)
+
+**Buy Now**
+
+![Buy Now](https://raw.githubusercontent.com/Prince-Coding-Lab/Stripe_AspNetCoreMvc3.1/master/PrinceLabz.Stripe/wwwroot/Stripe_s2.PNG)
+
+**Stripe Payment Dashboard**
+
+![Stripe Dashboard.](https://raw.githubusercontent.com/Prince-Coding-Lab/Stripe_AspNetCoreMvc3.1/master/PrinceLabz.Stripe/wwwroot/Stripe_s3.PNG)
